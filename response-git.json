@@ -1,0 +1,147 @@
+{
+/*
+HTTP/1.1 201 Created
+Server: GitHub.com
+Date: Wed, 01 May 2020 00:04:25 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 6120
+Cache-Control: private, max-age=60, s-maxage=60
+Vary: Accept, Authorization, Cookie, X-GitHub-OTP
+ETag: "0000000000000000000000000000000000000000000000000000"
+X-OAuth-Scopes: admin:org_hook, delete_repo, repo
+X-Accepted-OAuth-Scopes: public_repo, repo
+github-authentication-token-expiration: 2020-01-01 03:13:39 UTC
+Location: https://api.github.com/repos/your-github-account/name-repo-create
+X-GitHub-Media-Type: github.v3; format=json
+X-RateLimit-Limit: 4000
+X-RateLimit-Remaining: 4999
+X-RateLimit-Reset: 165160000
+X-RateLimit-Used: 1
+X-RateLimit-Resource: core
+Access-Control-Expose-Headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31136000; includeSubdomains; preload
+X-Frame-Options: deny
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Referrer-Policy: origin-when-cross-origin, strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'none'
+Vary: Accept-Encoding, Accept, X-Requested-With
+X-GitHub-Request-Id: AA00:0ADAA:00000AA:00AA0F:0000A000
+*/
+
+  "id": 00000000,
+  "node_id": "R_QQQQQQQQQQQ",
+  "name": "name-repo-create",
+  "full_name": "your-github-account/name-repo-create",
+  "private": false,
+  "owner": {
+    "login": "your-github-account",
+    "id": 000000000,
+    "node_id": "MMMMMMMMMMMMM",
+    "avatar_url": "https://avatars.githubusercontent.com/u/000000000000?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/your-github-account",
+    "html_url": "https://github.com/your-github-account",
+    "followers_url": "https://api.github.com/users/your-github-account/followers",
+    "following_url": "https://api.github.com/users/your-github-account/following{/other_user}",
+    "gists_url": "https://api.github.com/users/your-github-account/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/your-github-account/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/your-github-account/subscriptions",
+    "organizations_url": "https://api.github.com/users/your-github-account/orgs",
+    "repos_url": "https://api.github.com/users/your-github-account/repos",
+    "events_url": "https://api.github.com/users/your-github-account/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/your-github-account/received_events",
+    "type": "User",
+    "site_admin": false
+  },
+  "html_url": "https://github.com/your-github-account/name-repo-create",
+  "description": null,
+  "fork": false,
+  "url": "https://api.github.com/repos/your-github-account/name-repo-create",
+  "forks_url": "https://api.github.com/repos/your-github-account/name-repo-create/forks",
+  "keys_url": "https://api.github.com/repos/your-github-account/name-repo-create/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/your-github-account/name-repo-create/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/your-github-account/name-repo-create/teams",
+  "hooks_url": "https://api.github.com/repos/your-github-account/name-repo-create/hooks",
+  "issue_events_url": "https://api.github.com/repos/your-github-account/name-repo-create/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/your-github-account/name-repo-create/events",
+  "assignees_url": "https://api.github.com/repos/your-github-account/name-repo-create/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/your-github-account/name-repo-create/branches{/branch}",
+  "tags_url": "https://api.github.com/repos/your-github-account/name-repo-create/tags",
+  "blobs_url": "https://api.github.com/repos/your-github-account/name-repo-create/git/blobs{/sha}",
+  "git_tags_url": "https://api.github.com/repos/your-github-account/name-repo-create/git/tags{/sha}",
+  "git_refs_url": "https://api.github.com/repos/your-github-account/name-repo-create/git/refs{/sha}",
+  "trees_url": "https://api.github.com/repos/your-github-account/name-repo-create/git/trees{/sha}",
+  "statuses_url": "https://api.github.com/repos/your-github-account/name-repo-create/statuses/{sha}",
+  "languages_url": "https://api.github.com/repos/your-github-account/name-repo-create/languages",
+  "stargazers_url": "https://api.github.com/repos/your-github-account/name-repo-create/stargazers",
+  "contributors_url": "https://api.github.com/repos/your-github-account/name-repo-create/contributors",
+  "subscribers_url": "https://api.github.com/repos/your-github-account/name-repo-create/subscribers",
+  "subscription_url": "https://api.github.com/repos/your-github-account/name-repo-create/subscription",
+  "commits_url": "https://api.github.com/repos/your-github-account/name-repo-create/commits{/sha}",
+  "git_commits_url": "https://api.github.com/repos/your-github-account/name-repo-create/git/commits{/sha}",
+  "comments_url": "https://api.github.com/repos/your-github-account/name-repo-create/comments{/number}",
+  "issue_comment_url": "https://api.github.com/repos/your-github-account/name-repo-create/issues/comments{/number}",
+  "contents_url": "https://api.github.com/repos/your-github-account/name-repo-create/contents/{+path}",
+  "compare_url": "https://api.github.com/repos/your-github-account/name-repo-create/compare/{base}...{head}",
+  "merges_url": "https://api.github.com/repos/your-github-account/name-repo-create/merges",
+  "archive_url": "https://api.github.com/repos/your-github-account/name-repo-create/{archive_format}{/ref}",
+  "downloads_url": "https://api.github.com/repos/your-github-account/name-repo-create/downloads",
+  "issues_url": "https://api.github.com/repos/your-github-account/name-repo-create/issues{/number}",
+  "pulls_url": "https://api.github.com/repos/your-github-account/name-repo-create/pulls{/number}",
+  "milestones_url": "https://api.github.com/repos/your-github-account/name-repo-create/milestones{/number}",
+  "notifications_url": "https://api.github.com/repos/your-github-account/name-repo-create/notifications{?since,all,participating}",
+  "labels_url": "https://api.github.com/repos/your-github-account/name-repo-create/labels{/name}",
+  "releases_url": "https://api.github.com/repos/your-github-account/name-repo-create/releases{/id}",
+  "deployments_url": "https://api.github.com/repos/your-github-account/name-repo-create/deployments",
+  "created_at": "2020-01-01T00:00:24Z",
+  "updated_at": "2020-01-01T00:00:24Z",
+  "pushed_at": "2020-01-01T00:00:25Z",
+  "git_url": "git://github.com/your-github-account/name-repo-create.git",
+  "ssh_url": "git@github.com:your-github-account/name-repo-create.git",
+  "clone_url": "https://github.com/your-github-account/name-repo-create.git",
+  "svn_url": "https://github.com/your-github-account/name-repo-create",
+  "homepage": null,
+  "size": 0,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "language": null,
+  "has_issues": false,
+  "has_projects": false,
+  "has_downloads": false,
+  "has_wiki": false,
+  "has_pages": false,
+  "forks_count": 0,
+  "mirror_url": null,
+  "archived": false,
+  "disabled": false,
+  "open_issues_count": 1,
+  "license": null,
+  "allow_forking": false,
+  "is_template": false,
+  "topics": [
+
+  ],
+  "visibility": "public",
+  "forks": 0,
+  "open_issues": 0,
+  "watchers": 0,
+  "default_branch": "main",
+  "permissions": {
+    "admin": true,
+    "maintain": true,
+    "push": true,
+    "triage": true,
+    "pull": true
+  },
+  "allow_squash_merge": false,
+  "allow_merge_commit": false,
+  "allow_rebase_merge": false,
+  "allow_auto_merge": false,
+  "delete_branch_on_merge": false,
+  "allow_update_branch": false,
+  "network_count": 0,
+  "subscribers_count": 1
+}
+
